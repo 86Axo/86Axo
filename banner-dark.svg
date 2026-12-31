@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" font-family="system-ui,Segoe UI,Helvetica,Arial,sans-serif">
+<linearGradient id="g" x2="0" y2="1"><stop stop-color="#141a2b"/><stop offset="1" stop-color="#2b3050"/></linearGradient>
+<rect width="1200" height="300" rx="16" fill="url(#g)"/>
+<g fill="none" stroke="#f9d0a8" stroke-width="1.5"><circle cx="940" cy="300" r="98" opacity=".54"/><circle cx="940" cy="300" r="134" opacity=".45"/><circle cx="940" cy="300" r="170" opacity=".36"/><circle cx="940" cy="300" r="206" opacity=".28"/><circle cx="940" cy="300" r="242" opacity=".19"/><circle cx="940" cy="300" r="278" opacity=".11"/></g>
+<circle cx="940" cy="300" r="62" fill="#f08a4b"/>
+<text x="72" y="158" font-size="92" font-weight="800" fill="#fbe8d6">Axo86</text>
+<text x="76" y="208" font-size="25" fill="#c9bfc4">Websites in TypeScript, running on Cloudflare</text>
+</svg>
